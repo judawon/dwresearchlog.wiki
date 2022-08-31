@@ -14,6 +14,8 @@ https://user-images.githubusercontent.com/39824209/187611864-c829235e-0aa2-4e5f-
 
 3) 현재 문제: 러더가 높게 떠있어서, 앞뒤 좌우를 조작할 때 확 꺾이는 경향이 있음 
 
+
+
 2.먼저 너트를 사용해서 러더의 높이를 조절해보기
 https://user-images.githubusercontent.com/39824209/187678120-8845601d-a466-451f-bfbf-3172c38abd1e.jpg
 https://user-images.githubusercontent.com/39824209/187678128-cc6cb70e-1207-40f1-b795-86faab64c87d.jpg
