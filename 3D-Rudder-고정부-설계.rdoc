@@ -13,9 +13,28 @@ https://user-images.githubusercontent.com/39824209/187611714-05a32ce4-2305-48a7-
 https://user-images.githubusercontent.com/39824209/187611864-c829235e-0aa2-4e5f-afd2-775d0d690496.mp4
 
 3) 현재 문제: 러더가 높게 떠있어서, 앞뒤 좌우를 조작할 때 확 꺾이는 경향이 있음 
-▶ 먼저 너트를 사용해서 러더의 높이를 조절해보기
-▶ 조절된 높이에서 좀 더 안정적으로 러더를 조작할 수 있는지 확인해보기
-▶ 그렇다면 파트 재설계? 아니면 그냥 너트 껴서 사용
+
+2.먼저 너트를 사용해서 러더의 높이를 조절해보기
+![0831_4](https://user-images.githubusercontent.com/39824209/187678120-8845601d-a466-451f-bfbf-3172c38abd1e.jpg)
+![0831_5](https://user-images.githubusercontent.com/39824209/187678128-cc6cb70e-1207-40f1-b795-86faab64c87d.jpg)
+
+1) 조절된 높이에서 좀 더 안정적으로 러더를 조작할 수 있는지 확인해보기
+: 조작이 가능하고 유니티에서 값은 잘 나오나 기울어질 때 확 꺾이는 것은 남아있음
+
+3. 너트 + 13mm 파트 껴서 해보기
+![0831_6](https://user-images.githubusercontent.com/39824209/187683490-3b56c04f-d9e7-4b6d-8c50-ae51a467f401.jpg)
+![0831_7](https://user-images.githubusercontent.com/39824209/187683499-997bfb8a-307b-430f-a772-c7c7a398bec3.jpg)
+
+1) 문제: 볼과 볼과 맞닿는 부분이 떠있고 조작이 가능하나 기울어질 때 확 꺾이는 것 있음.
+
+4. 너트와 13mm 파트를 끼면 볼이 뜨는 문제가 있어서 13mm 파트만 껴서 두기
+
+![0831_8](https://user-images.githubusercontent.com/39824209/187688159-3437b402-4170-4e37-9f92-234ea29e0842.jpg)
+![0831_9](https://user-images.githubusercontent.com/39824209/187688168-d6fc14c4-cca8-496f-b148-f9e32e50eb42.jpg)
+
+1) 문제: 기울일 때 탁 걸리는 느낌과 소리가 있음
+
+▶ 미끌린다면, 미끄럼 방지 스프레이를 뿌려볼까??
 
 
 
