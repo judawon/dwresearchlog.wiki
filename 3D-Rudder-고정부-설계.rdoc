@@ -1,0 +1,21 @@
+Welcome to the dwresearchlog wiki!
+
+1. 설계된 Rudder 고정 파트를 사용해도 유니티에서 값이 끊키지 않고 잘 나오는 지 확인
+
+1) 현재 상태: 발로 러더를 조작할 때 움직이는 문제가 발생하여, 볼을 사용해서 밑판과 볼이랑 파트 높이만큼 떠있게 고정해 놓음.
+
+https://user-images.githubusercontent.com/39824209/187610458-d39dcb1e-86cc-46ed-b94d-5e230e12c115.jpg
+https://user-images.githubusercontent.com/39824209/187610463-0c68383f-adf3-4ab1-8905-e7c59945c0b6.jpg
+https://user-images.githubusercontent.com/39824209/187611714-05a32ce4-2305-48a7-9fbb-693bd00dfa9c.png
+
+2) 값은 잘 나옴.
+
+https://user-images.githubusercontent.com/39824209/187611864-c829235e-0aa2-4e5f-afd2-775d0d690496.mp4
+
+3) 현재 문제: 러더가 높게 떠있어서, 앞뒤 좌우를 조작할 때 확 꺾이는 경향이 있음 
+▶ 먼저 너트를 사용해서 러더의 높이를 조절해보기
+▶ 조절된 높이에서 좀 더 안정적으로 러더를 조작할 수 있는지 확인해보기
+▶ 그렇다면 파트 재설계? 아니면 그냥 너트 껴서 사용
+
+
+
